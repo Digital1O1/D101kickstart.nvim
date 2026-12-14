@@ -3,6 +3,8 @@
 ## TL;DR Install notes 
 ### Copy/paste the following below
 ```bash
+sudo apt update
+sudo apt install -y git curl unzip build-essential ripgrep nodejs npm
 git clone https://github.com/Digital1O1/D101kickstart.nvim "${XDG_CONFIG_HOME:-$HOME/.config}"/nvim
 ```
 
