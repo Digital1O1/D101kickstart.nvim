@@ -1,5 +1,11 @@
 # kickstart.nvim
 
+## TL;DR Install notes 
+### Copy/paste the following below
+```bash
+git clone https://github.com/Digital1O1/D101kickstart.nvim "${XDG_CONFIG_HOME:-$HOME/.config}"/nvim
+```
+
 ## Introduction
 
 A starting point for Neovim that is:
@@ -91,7 +97,10 @@ it's recommended to track it in version control (see `:help vim.pack-lockfile`).
 <details><summary> Linux and Mac </summary>
 
 ```sh
-git clone https://github.com/nvim-lua/kickstart.nvim.git "${XDG_CONFIG_HOME:-$HOME/.config}"/nvim
+git clone https://github.com/Digital1O1/D101kickstart.nvim "${XDG_CONFIG_HOME:-$HOME/.config}"/nvim
+
+# git clone https://github.com/nvim-lua/kickstart.nvim.git "${XDG_CONFIG_HOME:-$HOME/.config}"/nvim
+
 ```
 
 </details>
