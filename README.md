@@ -3,8 +3,12 @@
 ## TL;DR Install notes 
 ### Copy/paste the following below
 ```bash
-sudo apt update
-sudo apt install -y git curl unzip build-essential ripgrep nodejs npm
+sudo apt update -y 
+sudo apt install -y git curl unzip build-essential ripgrep nodejs npm ninja-build gettext cmake clangd libtree-sitter-dev
+git clone https://github.com/neovim/neovim && cd neovim
+git checkout stable
+make CMAKE_BUILD_TYPE=RelWithDebInfo
+sudo make install
 git clone https://github.com/Digital1O1/D101kickstart.nvim "${XDG_CONFIG_HOME:-$HOME/.config}"/nvim
 ```
 
